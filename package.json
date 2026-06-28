@@ -1,0 +1,22 @@
+{
+  "name": "test-supabase",
+  "version": "1.0.0",
+  "description": "使用 @supabase/server 搭建的 Supabase 服务端示例",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "concurrently -n server,web -c green,cyan \"npm:dev:server\" \"npm:dev:web\"",
+    "dev:server": "node --env-file=.env src/server.js",
+    "dev:web": "npm --prefix web run dev",
+    "postinstall": "npm --prefix web install"
+  },
+  "author": "zentrix566",
+  "license": "MIT",
+  "dependencies": {
+    "@supabase/server": "^1.2.0",
+    "@supabase/supabase-js": "^2.108.2"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.3"
+  }
+}

@@ -1,0 +1,10 @@
+# Supabase 本地与部署配置
+# 完整字段说明见 https://supabase.com/docs/guides/cli/config
+
+project_id = "test-supabase"
+
+# Edge Functions 配置
+# 对于使用 "user" 以外鉴权模式（none / publishable / secret）的函数，
+# 必须把 verify_jwt 设为 false，让 withSupabase 自己来做鉴权校验。
+[functions.api]
+verify_jwt = false
